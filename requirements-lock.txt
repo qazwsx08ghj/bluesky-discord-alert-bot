@@ -24,7 +24,7 @@ pydantic==2.14.1
 pydantic_core==2.50.1
 python-dotenv==1.2.4
 requests==2.34.2
-sqlparse==0.6.0
+sqlparse==0.6.1
 tlds==2026093003
 typing-inspection==0.4.4
 typing_extensions==4.16.0
